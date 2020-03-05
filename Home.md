@@ -77,5 +77,4 @@ Welcome to the Creature-Editor wiki!
 - Genetic Algorithm monitoring
 ![](https://github.com/jjuiddong/Creature-Editor/blob/master/Doc/evolution2.jpg?raw=true)
 - Genome Load
-![](https://github.com/jjuiddong/Creature-Editor/blob/master/Doc/genome%20load.jpg?raw=true)
-
+![](https://github.com/jjuiddong/Creature-Editor/blob/master/Doc/genome%20load1.jpg?raw=true)
