@@ -78,5 +78,5 @@ Welcome to the Creature-Editor wiki!
 ![](https://github.com/jjuiddong/Creature-Editor/blob/master/Doc/evolution2.jpg?raw=true)
 - Genome Load
 ![](https://github.com/jjuiddong/Creature-Editor/blob/master/Doc/genome%20load1.jpg?raw=true)
-- Factory (Open Dynamics Sample) (https://www.youtube.com/watch?v=WT4JstvMUmQ)
-![](https://github.com/jjuiddong/Creature-Editor/blob/master/Doc/factory1.jpg?raw=true)
+- Factory1 (Open Dynamics Sample) (https://www.youtube.com/watch?v=WT4JstvMUmQ)
+![](https://github.com/jjuiddong/Creature-Editor/blob/master/Doc/factory3.jpg?raw=true)
